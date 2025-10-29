@@ -12,7 +12,7 @@
   box-sizing: border-box;
 }
 
-html, body, #root {
+html, #root {
   height: 100%;
 }
 
@@ -66,6 +66,7 @@ body {
   display: grid;
   grid-template-columns: 1fr 360px;
   gap: 18px;
+  margin-bottom: 20px;
 }
 
 .card {
